@@ -1,0 +1,8 @@
+<?php
+/*   __________________________________________________
+    |  Obfuscated by YAK Pro - Php Obfuscator  2.0.16  |
+    |              on 2025-07-23 11:20:13              |
+    |    GitHub: https://github.com/pk-fr/yakpro-po    |
+    |__________________________________________________|
+*/
+ namespace App\Http\Controllers; use Illuminate\Http\Request; use App\Models\Floor; class FloorController extends Controller { public function list() { $data["\x6c\145\x76\145\x6c"] = 22; return view("\146\154\157\157\162\56\154\151\x73\164", compact("\144\x61\164\141")); } public function create() { $data["\154\145\166\145\154"] = 22; return view("\x66\x6c\157\x6f\x72\x2e\143\162\x65\141\x74\145", compact("\144\x61\x74\x61")); } public function edit($slug) { $data["\146\154\157\157\x72"] = Floor::where("\x73\154\165\147", $slug)->first(); $data["\154\x65\x76\145\154"] = 22; return view("\146\154\x6f\x6f\x72\56\145\x64\151\x74", compact("\144\141\x74\141")); } public function delete() { $inputs = request()->all(); $floor = Floor::find($inputs["\x66\154\157\x6f\x72\x5f\151\x64"]); $floor->delete(); $data["\x6c\x65\x76\x65\x6c"] = 23; return view("\x66\154\157\x6f\x72\56\x6c\x69\x73\x74", compact("\x64\x61\164\141")); } public function store(Request $request) { $inputs = request()->all(); Floor::create($inputs); $data["\x6c\145\166\145\x6c"] = 21; return redirect()->route("\146\x6c\157\157\x72\137\x6c\151\163\164"); } public function update(Request $request) { $inputs = request()->all(); $floor = Floor::find($inputs["\146\154\x6f\x6f\162\137\x69\x64"]); $floor->update($inputs); $data["\x6c\x65\x76\145\x6c"] = 21; return redirect()->route("\x66\x6c\157\x6f\162\x5f\154\151\x73\x74"); } }
